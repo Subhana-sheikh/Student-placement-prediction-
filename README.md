@@ -255,4 +255,5 @@ Or open the `.ipynb` file directly in **Google Colab** or **VS Code** and upload
 
 ## License
 
-This project is open source and available under the [MIT License](LICENSE). *(Add a `LICENSE` file if you plan to include one.)*
+This project is for educational purpose. All rights reserved. You can view the code for learning , but please do not copy or reuse it commercially without permission.
+
